@@ -1,7 +1,3 @@
----
-
-### 2️⃣ ملف `README.md` الخاص بالـ Frontend (React)
-> **مكان الحفظ:** داخل المجلد الرئيسي لـ `AI-Resume-Screener-frontend`
 
 ```markdown
 # AI Resume Screener (Frontend) 🌐
